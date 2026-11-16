@@ -683,3 +683,217 @@ header.major p {
 		animation: none !important;
 	}
 }
+
+html {
+	scrollbar-width: thin;
+	scrollbar-color: #3a3d4a var(--bg);
+}
+
+body,
+input,
+select,
+textarea {
+	font-weight: 400;
+	-webkit-font-smoothing: antialiased;
+	text-rendering: optimizeLegibility;
+}
+
+::selection {
+	background: var(--accent);
+	color: var(--bg);
+}
+
+#header.alt {
+	padding: 2.6em 1.5em 1em !important;
+}
+
+#header.alt h1 {
+	font-size: 2.1rem !important;
+	letter-spacing: -0.01em;
+}
+
+#header.alt p {
+	font-size: 0.78rem !important;
+	letter-spacing: 0.16em;
+	text-transform: uppercase;
+}
+
+#nav {
+	box-shadow: none;
+	padding: 0.3em 0.4em !important;
+}
+
+#nav ul li a {
+	padding: 0 1em;
+	transition: color 0.2s ease, box-shadow 0.2s ease;
+}
+
+#nav ul li a:hover {
+	box-shadow: inset 0 -1px 0 var(--line) !important;
+}
+
+#main > .main {
+	border-top-color: var(--line);
+}
+
+@media screen and (min-width: 981px) {
+	#main > .main {
+		padding: 4em 3.5em 2.5em 3.5em;
+	}
+}
+
+#main header.major {
+	margin-bottom: 2.2em;
+}
+
+#main header.major h2 {
+	font-size: 2.1rem;
+	line-height: 1.2;
+}
+
+#main header.major h2:after {
+	background-image: none;
+	background-color: var(--accent);
+	width: 2.5em;
+	height: 2px;
+}
+
+#main header.major p {
+	max-width: 34em;
+	margin-left: auto;
+	margin-right: auto;
+	line-height: 1.7;
+}
+
+.spotlight {
+	padding: 2.4em 2.6em;
+	gap: 2.2em;
+}
+
+.spotlight p {
+	max-width: 36em;
+	font-size: 1.02rem;
+	line-height: 1.75;
+}
+
+.spotlight .image {
+	border-color: transparent;
+}
+
+.spotlight .image img {
+	box-shadow: 0 0 0 1px var(--line), 0 0 0 0.5em var(--bg);
+}
+
+.filter-bar {
+	margin-bottom: 2em;
+}
+
+.filter-btn {
+	padding: 0.75em 1.15em;
+	font-size: 0.82rem;
+	color: #b4b6c2;
+	transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.filter-btn:hover {
+	border-color: rgba(255, 255, 255, 0.25);
+	color: var(--text);
+}
+
+.filter-btn.is-active:hover {
+	border-color: var(--accent);
+	color: #121318;
+}
+
+.project-card {
+	padding: 1.5em 1.6em;
+	border-radius: 10px;
+}
+
+.project-card h3 {
+	font-size: 1.25rem;
+	line-height: 1.25;
+	margin-bottom: 0.5em;
+}
+
+.project-card .label {
+	font-size: 0.7rem;
+	font-weight: 600;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+}
+
+.project-card > p:not(.label) {
+	font-size: 0.98rem;
+	line-height: 1.7;
+}
+
+.project-card .shot,
+.shot-gallery .slides {
+	border-radius: 8px;
+}
+
+.stack li {
+	padding: 0.22em 0.65em;
+	font-size: 0.76rem;
+	color: #c9cad2;
+	background: transparent;
+}
+
+.button,
+#main .button {
+	height: 2.5em;
+	line-height: 2.5em;
+	padding: 0 1.2em;
+	transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.button:hover,
+#main .button:hover {
+	box-shadow: inset 0 0 0 1px var(--accent) !important;
+}
+
+.button.primary:hover,
+#main .button.primary:hover {
+	box-shadow: none !important;
+}
+
+.statistics li {
+	padding: 1.3em 1.4em;
+	border-radius: 10px;
+}
+
+.statistics li strong {
+	font-size: 1.1rem;
+}
+
+.statistics li p {
+	font-size: 0.95rem;
+	line-height: 1.6;
+}
+
+#cta header.major p {
+	max-width: 32em;
+}
+
+@media screen and (max-width: 736px) {
+	#header.alt {
+		padding: 2em 1em 0.8em !important;
+	}
+
+	#header.alt h1 {
+		font-size: 1.8rem !important;
+	}
+
+	#main header.major h2 {
+		font-size: 1.7rem;
+	}
+
+	.spotlight {
+		padding: 1.4em 1.2em;
+	}
+
+	.project-card {
+		padding: 1.2em;
+	}
+}
