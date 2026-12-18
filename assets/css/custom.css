@@ -162,6 +162,12 @@ article.special,
 	scroll-margin-top: 5em;
 }
 
+#wrapper {
+	width: min(64em, calc(100vw - 4em));
+	max-width: none;
+	margin-inline: max(2em, calc((100vw - 64em) / 2));
+}
+
 header.major h2:after {
 	background: var(--accent);
 	height: 2px;
@@ -276,8 +282,6 @@ header.major p {
 	grid-template-columns: 1fr 1fr;
 	gap: 1em;
 	text-align: left;
-		width: min(100%, 80rem);
-	margin-inline: auto;
 }
 
 .project-grid--featured {
