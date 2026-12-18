@@ -351,6 +351,7 @@ header.major p {
 
 .project-grid--featured .shot-gallery {
 	max-width: 48em;
+	align-self: center;
 }
 
 .slider-stage {
