@@ -162,11 +162,6 @@ article.special,
 	scroll-margin-top: 5em;
 }
 
-#wrapper {
-	width: min(64em, calc(100vw - 4em));
-	max-width: none;
-	margin-inline: max(2em, calc((100vw - 64em) / 2));
-}
 
 header.major h2:after {
 	background: var(--accent);
