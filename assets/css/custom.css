@@ -897,3 +897,29 @@ textarea {
 		padding: 1.2em;
 	}
 }
+
+#art .project-card {
+	grid-column: 1 / -1;
+}
+
+.sprite-groups {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+	gap: 1.4em 2.4em;
+	width: 100%;
+	margin: 0 0 1.2em 0;
+}
+
+.sprite-groups .sprite-group {
+	margin: 0 0 0.6em 0;
+	font-size: 0.72rem;
+	font-weight: 600;
+	letter-spacing: 0.14em;
+	text-transform: uppercase;
+	color: var(--muted);
+}
+
+.sprite-groups .sprite-grid {
+	grid-template-columns: repeat(auto-fill, minmax(6rem, 1fr));
+	margin: 0;
+}
