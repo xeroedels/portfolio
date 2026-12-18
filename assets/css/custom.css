@@ -276,6 +276,8 @@ header.major p {
 	grid-template-columns: 1fr 1fr;
 	gap: 1em;
 	text-align: left;
+		width: min(100%, 80rem);
+	margin-inline: auto;
 }
 
 .project-grid--featured {
