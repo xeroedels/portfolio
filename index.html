@@ -193,7 +193,21 @@
 							</ul>
 						</article>
 						<article class="project-card" data-tags="game">
-							<img class="shot" src="images/KataSogaGameplay.png" alt="Screenshot of Kata Soga gameplay" width="1280" height="720" loading="lazy" onerror="this.hidden=true" />
+							<div class="shot-gallery" data-slider role="region" aria-roledescription="carousel" aria-label="Kata Soga screenshots" tabindex="0">
+								<div class="slider-stage">
+									<div class="slides">
+										<img data-caption="Game board" class="shot" src="images/KataSoga.png" alt="Kata Soga empty guess grid with on-screen keyboard" width="1907" height="902" loading="lazy" onerror="this.hidden=true" />
+										<img data-caption="How to play" class="thumb" src="images/KataSogaTutorial.png" alt="Kata Soga how to play dialog in Indonesian" width="1917" height="906" loading="lazy" onerror="this.hidden=true" />
+									</div>
+									<button type="button" class="slider-btn slider-prev" aria-label="Previous screenshot" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+									<button type="button" class="slider-btn slider-next" aria-label="Next screenshot" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+								</div>
+								<div class="slider-bar" hidden>
+									<span class="slider-caption" aria-live="polite"></span>
+									<div class="slider-dots"></div>
+									<span class="slider-count"></span>
+								</div>
+							</div>
 							<p class="label">Browser game</p>
 							<h3>Kata Soga</h3>
 							<p>
