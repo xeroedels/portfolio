@@ -251,7 +251,23 @@
 							</ul>
 						</article>
 						<article class="project-card" data-tags="game">
-							<img class="shot" src="images/mahjong.png" alt="Screenshot of Mahjong Solitaire gameplay" width="1280" height="720" loading="lazy" onerror="this.hidden=true" />
+							<div class="shot-gallery" data-slider role="region" aria-roledescription="carousel" aria-label="Mahjong Solitaire screenshots" tabindex="0">
+								<div class="slider-stage">
+									<div class="slides">
+										<img data-caption="Gameplay" class="shot" src="images/MahjongGameplay.png" alt="Mahjong Solitaire board with the holding rack and undo, hint, and shuffle buttons" width="1917" height="917" loading="lazy" onerror="this.hidden=true" />
+										<img data-caption="Main menu" class="thumb" src="images/MahjongMainMenu.png" alt="Mahjong Solitaire main menu with New game, Continue game, and How to play buttons" width="1917" height="907" loading="lazy" onerror="this.hidden=true" />
+										<img data-caption="How to play" class="thumb" src="images/MahjongTutorial.png" alt="Mahjong Solitaire How to play panel listing the rules" width="1917" height="897" loading="lazy" onerror="this.hidden=true" />
+										<img data-caption="Pause menu" class="thumb" src="images/MahjongPaused.png" alt="Mahjong Solitaire pause menu" width="1917" height="916" loading="lazy" onerror="this.hidden=true" />
+									</div>
+									<button type="button" class="slider-btn slider-prev" aria-label="Previous screenshot" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg></button>
+									<button type="button" class="slider-btn slider-next" aria-label="Next screenshot" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg></button>
+								</div>
+								<div class="slider-bar" hidden>
+									<span class="slider-caption" aria-live="polite"></span>
+									<div class="slider-dots"></div>
+									<span class="slider-count"></span>
+								</div>
+							</div>
 							<p class="label">Browser game</p>
 							<h3>Mahjong Solitaire</h3>
 							<p>
