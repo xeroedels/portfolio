@@ -925,3 +925,39 @@ textarea {
 	grid-template-columns: repeat(auto-fill, minmax(6rem, 1fr));
 	margin: 0;
 }
+
+/* Keep the menu on one row */
+#nav,
+#nav.alt {
+	width: max-content !important;
+}
+
+#nav ul {
+	display: flex;
+	flex-wrap: nowrap;
+	white-space: nowrap;
+}
+
+@media screen and (max-width: 736px) {
+	#nav,
+	#nav.alt {
+		width: calc(100% - 1.5em) !important;
+	}
+
+	#nav ul {
+		flex-wrap: nowrap;
+		justify-content: safe center;
+		overflow-x: auto;
+		scrollbar-width: none;
+	}
+
+	#nav ul li {
+		flex: 0 0 auto;
+	}
+}
+
+#nav,
+#nav.alt {
+	background: #121318 !important;
+	opacity: 1 !important;
+}
